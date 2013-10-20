@@ -1,1 +1,3 @@
-Welcome to the transmission-patches wiki!
+Stubborn and limited people do not want to [implement](https://trac.transmissionbt.com/ticket/452) it in upstream. Because they [fear](https://trac.transmissionbt.com/wiki/Can%20I%20sequence%20the%20files%20I%20download%20), that this will be bad for a swarm. Well yes, this could be bad for a swarm, if all the people suddenly have started to use sequential download. But this not gonna happen, because people are not dumb, like those prominent developers may think. People won't turn on this setting (which is off by default) when there are small number of seeds and low bandwidth, because it is in their interests to download in a optimal way. But if there are 200 seeds and download rate is 50 Mbps then nothing gonna happen, if you will download sequentially!
+
+Programmers are always stupid with inventing their own models of the World. Because the World is not a model!
